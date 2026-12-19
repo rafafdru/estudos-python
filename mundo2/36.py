@@ -1,0 +1,1 @@
+#A enumeração dos exercícios segue a partir do último exercício do mundo 1, não sendo zerada por conta do início do mundo 2.
